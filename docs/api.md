@@ -1,3 +1,8 @@
+---
+verified: "a9621781c9c8426f65b68cb1272d06e427dc7c81"
+covers: "cli/**,src/**"
+---
+
 # API Reference
 
 The BrowseFleet HTTP API. All endpoints return JSON unless otherwise noted. Authentication is the `x-api-key` header when `API_KEYS` is configured; omit it when running unauthenticated (default for local dev).

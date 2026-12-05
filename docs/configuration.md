@@ -1,3 +1,8 @@
+---
+verified: "a9621781c9c8426f65b68cb1272d06e427dc7c81"
+covers: "cli/**,src/**,docker-compose.yml"
+---
+
 # Configuration
 
 All configuration is via environment variables. The full list with safe defaults lives in [`.env.example`](../.env.example); copy it to `.env` for a local dev run. The source of truth is the zod schema in [`src/config.ts`](../src/config.ts).

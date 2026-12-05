@@ -1,3 +1,8 @@
+---
+verified: "a9621781c9c8426f65b68cb1272d06e427dc7c81"
+covers: "cli/**,src/**"
+---
+
 # Architecture (browsefleet internals)
 
 BrowseFleet is one Node process that manages a pool of Chrome child processes and exposes them over HTTP. There is no auxiliary service. State lives in SQLite. The whole thing fits on a $4-per-month VPS.
